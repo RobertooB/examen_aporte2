@@ -1,0 +1,2 @@
+rootProject.name = 'sistema-microservicios'
+include 'eureka-server', 'gateway', 'clientes-service', 'productos-service', 'pedidos-service', 'notificaciones-service'

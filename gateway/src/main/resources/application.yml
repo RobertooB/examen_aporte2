@@ -1,0 +1,40 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: gateway
+  cloud:
+    gateway:
+      mvc:
+        discovery:
+          locator:
+            enabled: true
+            lower-case-service-id: true
+        routes:
+          - id: clientes-service
+            uri: lb://clientes-service
+            predicates:
+              - Path=/api/clientes/**
+            filters:
+              - RewritePath=/api/clientes(?<segment>/?.*), /clientes$\{segment}
+          - id: productos-service
+            uri: lb://productos-service
+            predicates:
+              - Path=/api/productos/**
+            filters:
+              - RewritePath=/api/productos(?<segment>/?.*), /productos$\{segment}
+          - id: pedidos-service
+            uri: lb://pedidos-service
+            predicates:
+              - Path=/api/pedidos/**
+            filters:
+              - RewritePath=/api/pedidos(?<segment>/?.*), /pedidos$\{segment}
+eureka:
+  client:
+    service-url:
+      defaultZone: http://eureka-server:8761/eureka/
+logging:
+  level:
+    org.springframework.cloud.gateway: TRACE
+    org.springframework.web: DEBUG
+    org.springframework.cloud.client.loadbalancer: TRACE

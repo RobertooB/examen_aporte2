@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="clientes-service" options="-parameters" />
+      <module name="clientes-service.main" options="-parameters" />
+      <module name="clientes-service.test" options="-parameters" />
+      <module name="eureka-server" options="-parameters" />
+      <module name="eureka-server.main" options="-parameters" />
+      <module name="eureka-server.test" options="-parameters" />
+      <module name="gateway" options="-parameters" />
+      <module name="gateway.main" options="-parameters" />
+      <module name="gateway.test" options="-parameters" />
+      <module name="notificaciones-service" options="-parameters" />
+      <module name="notificaciones-service.main" options="-parameters" />
+      <module name="notificaciones-service.test" options="-parameters" />
+      <module name="pedidos-service" options="-parameters" />
+      <module name="pedidos-service.main" options="-parameters" />
+      <module name="pedidos-service.test" options="-parameters" />
+      <module name="productos-service" options="-parameters" />
+      <module name="productos-service.main" options="-parameters" />
+      <module name="productos-service.test" options="-parameters" />
+    </option>
+  </component>
+</project>
